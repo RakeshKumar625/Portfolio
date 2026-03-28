@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakesh Kumar | Data Scientist & ML Engineer</title>
+    <meta name="description"
+        content="Portfolio of Rakesh Kumar, a Computer Science student specializing in Data Science, ML, and Full-Stack Development.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=JetBrains+Mono:wght@400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="custom-cursor">
+        <div class="cursor-extra"></div>
+    </div>
+    <div class="noise-overlay"></div>
+    <div class="atmosphere">
+        <div class="glow-sphere glow-blue"></div>
+        <div class="glow-sphere glow-violet"></div>
+        <canvas id="particle-pipeline"></canvas>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">RAKESH<span>_KUMAR</span></div>
+        <nav>
+            <a href="#about">SYSTEM_CORE</a>
+            <a href="#projects">PROJECTS</a>
+            <a href="#lab">LAB</a>
+            <a href="#contact" class="nav-cta">CONNECT</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-container">
+            <div class="hero-text-content">
+                <div class="badge">SYSTEM READY // ASPIRING_DATA_SCIENTIST</div>
+                <h1 class="hero-title">Architecting the Future with <span class="text-gradient">Data Intelligence</span>
+                </h1>
+                <p class="hero-subtitle">Final-year Computer Science student specializing in Data Science, Machine
+                    Learning, and Full-Stack Development. Passionate about transforming real-world problems into
+                    scalable, data-driven systems.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">VIEW PROJECTS</a>
+                    <a href="assets/Rakesh_resume_AI&DS.pdf" class="btn-secondary" download>DOWNLOAD RESUME</a>
+                    <a href="#contact" class="btn-ghost">CONTACT ME</a>
+                </div>
+            </div>
+
+            <div class="workstation-viewport">
+                <div class="scene-3d">
+                    <div class="workstation-main">
+                        <div class="glass-display-frame">
+                            <div class="display-content">
+                                <div class="code-editor-panel">
+                                    <pre><code><span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">from</span> sklearn <span class="keyword">import</span> ml
+
+<span class="const">model</span> = ml.<span class="func">train</span>(dataset)
+<span class="keyword">return</span> model.<span class="func">predict</span>(X_test)</code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hologram hologram-1">
+                            <div class="chart-viz">
+                                <div class="bar" style="height: 60%"></div>
+                                <div class="bar" style="height: 90%"></div>
+                                <div class="bar" style="height: 40%"></div>
+                                <div class="bar" style="height: 70%"></div>
+                            </div>
+                            <div class="label">DATA_ANALYTICS</div>
+                        </div>
+
+                        <div class="hologram hologram-2">
+                            <canvas id="neural-net-viz"></canvas>
+                            <div class="label">NEURAL_CORE</div>
+                        </div>
+
+                        <div class="drifting-objects" id="drift-container"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="system-core" id="about">
+        <div class="core-container">
+            <div class="core-visual">
+                <div class="core-outer-ring"></div>
+                <div class="core-inner-ring"></div>
+                <div class="core-profile-frame">
+                    <img src="assets/profile_rakesh.jpeg" alt="Rakesh Kumar" id="profile-img">
+                </div>
+            </div>
+            <div class="core-content">
+                <span class="section-badge">ABOUT_SYSTEM</span>
+                <h2 class="section-title">A Problem-Solver at the <span class="text-gradient">Nexus of
+                        Intelligence</span></h2>
+                <p class="core-bio">
+                    Rakesh Kumar is a final-year B.Tech Computer Science student with a strong foundation in Data
+                    Structures, Algorithms, Machine Learning, and Software Development. He builds projects that combine
+                    analytical thinking with practical implementation.
+                </p>
+                <div class="core-stats">
+                    <div class="stat-box">
+                        <span class="stat-value">ML</span>
+                        <span class="stat-label">SPECIALIZATION</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value">EDA</span>
+                        <span class="stat-label">EXPERT</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value">SQL</span>
+                        <span class="stat-label">DATABASE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+        <div class="section-header">
+            <span class="section-badge">PROJECT_RECORDS</span>
+            <h2 class="section-title">Featured <span class="text-gradient">Deployments</span></h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">ALL_SYSTEMS</button>
+                <button class="filter-btn" data-filter="ai">AI / ML</button>
+                <button class="filter-btn" data-filter="data">DATA_ANALYTICS</button>
+                <button class="filter-btn" data-filter="vision">COMPUTER_VISION</button>
+            </div>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card" data-category="data">
+                <div class="card-glass">
+                    <div class="card-visual">
+                        <div class="visual-placeholder covid-viz"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta"><span class="card-tag">DATA_SCIENCE</span><span
+                                class="card-id">#PRJ-01</span></div>
+                        <h3 class="card-title">COVID-19 Insights Engine</h3>
+                        <p class="card-description">In-depth EDA on global COVID-19 datasets to uncover infection trends
+                            and socio-economic patterns.</p>
+                        <div class="card-tech">
+                            <span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
+                        </div>
+                        <a href="https://github.com/RakeshKumar625/COVID-19-Data-Analysis-Project" target="_blank"
+                            class="card-link">VIEW_PIPELINE <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card" data-category="ai">
+                <div class="card-glass">
+                    <div class="card-visual">
+                        <div class="visual-placeholder employee-viz"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta"><span class="card-tag">PREDICTIVE_ANALYTICS</span><span
+                                class="card-id">#PRJ-02</span></div>
+                        <h3 class="card-title">Employee Retention Analysis</h3>
+                        <p class="card-description">Analyzed attrition metrics to identify productivity factors and
+                            built predictive forecasting models.</p>
+                        <div class="card-tech"><span>Python</span><span>Scikit-Learn</span><span>Machine Learning</span>
+                        </div>
+                        <a href="https://github.com/RakeshKumar625/Employee-Performance-and-Retention-Analysis"
+                            target="_blank" class="card-link">ACCESS_SYSTEM <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card" data-category="ai">
+                <div class="card-glass">
+                    <div class="card-visual">
+                        <div class="visual-placeholder chatbot-viz"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta"><span class="card-tag">NLP</span><span class="card-id">#PRJ-03</span>
+                        </div>
+                        <h3 class="card-title">AI ChatBot System</h3>
+                        <p class="card-description">Intelligent bot with contextual response generation and automated
+                            workflow execution.</p>
+                        <div class="card-tech"><span>Python</span><span>OpenAI API</span><span>Automation</span></div>
+                        <a href="https://github.com/RakeshKumar625/Mega_Project_Chat_Bot" target="_blank"
+                            class="card-link">INIT_SESSION <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card" data-category="ai">
+                <div class="card-glass">
+                    <div class="card-visual">
+                        <div class="visual-placeholder jarvis-viz"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta"><span class="card-tag">AUTOMATION</span><span
+                                class="card-id">#PRJ-04</span></div>
+                        <h3 class="card-title">JARVIS AI Assistant</h3>
+                        <p class="card-description">Voice-controlled assistant for system-level automation and real-time
+                            command handling.</p>
+                        <div class="card-tech"><span>Python</span><span>SpeechRecognition</span><span>Automation</span>
+                        </div>
+                        <a href="https://github.com/RakeshKumar625/Mega_Project_JARVIS" target="_blank"
+                            class="card-link">ACTIVATE_VOICE <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card" data-category="ai">
+                <div class="card-glass">
+                    <div class="card-visual">
+                        <div class="visual-placeholder rainfall-viz"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta"><span class="card-tag">REGRESSION</span><span
+                                class="card-id">#PRJ-05</span></div>
+                        <h3 class="card-title">Rainfall Prediction</h3>
+                        <p class="card-description">Predictive modeling of rainfall patterns using Linear Regression and
+                            statistical analysis.</p>
+                        <div class="card-tech"><span>Python</span><span>Scikit-Learn</span><span>Pandas</span></div>
+                        <a href="https://github.com/RakeshKumar625/Rainfall-Prediction-Using-Linear-Regression"
+                            target="_blank" class="card-link">VIEW_FORECAST <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card" data-category="vision">
+                <div class="card-glass">
+                    <div class="card-visual">
+                        <div class="visual-placeholder weapon-viz"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta"><span class="card-tag">CV / DEEP_LEARNING</span><span
+                                class="card-id">#PRJ-06</span></div>
+                        <h3 class="card-title">Weapon Detection System</h3>
+                        <p class="card-description">Computer vision model for real-world security use cases involving
+                            weapon identification.</p>
+                        <div class="card-tech"><span>Python</span><span>Computer Vision</span><span>Deep Learning</span>
+                        </div>
+                        <a href="https://github.com/RakeshKumar625/Weapon_Detector" target="_blank"
+                            class="card-link">DEPLOY_VISION <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lab-section" id="lab">
+        <div class="section-header">
+            <span class="section-badge">CORE_INFRASTRUCTURE</span>
+            <h2 class="section-title">Technical <span class="text-gradient">Toolbox</span></h2>
+        </div>
+
+        <div class="lab-grid">
+            <div class="lab-category">
+                <div class="category-header"><span class="cat-icon">⟁</span>
+                    <h3>Programming</h3>
+                </div>
+                <ul class="simple-skill-list">
+                    <li class="skill-item">Python</li>
+                    <li class="skill-item">C</li>
+                    <li class="skill-item">SQL</li>
+
+                </ul>
+            </div>
+            <div class="lab-category">
+                <div class="category-header"><span class="cat-icon">⌬</span>
+                    <h3>Data & AI</h3>
+                </div>
+                <ul class="simple-skill-list">
+                    <li class="skill-item">Machine Learning</li>
+                    <li class="skill-item">Neural Networks</li>
+                    <li class="skill-item">NumPy / Pandas</li>
+                    <li class="skill-item">Data Visualization</li>
+                </ul>
+            </div>
+            <div class="lab-category">
+                <div class="category-header"><span class="cat-icon">◻</span>
+                    <h3>Web & Tools</h3>
+                </div>
+                <ul class="simple-skill-list">
+                    <li class="skill-item">HTML / CSS / JS</li>
+                    <li class="skill-item">Node.js / MySQL</li>
+                    <li class="skill-item">Git & GitHub</li>
+                    <li class="skill-item">VS Code / Jupyter</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="section-header">
+            <span class="section-badge">READY_FOR_ENGAGEMENT</span>
+            <h2 class="section-title">Initiate <span class="text-gradient">Connectivity</span></h2>
+            <p class="hero-subtitle">Seeking opportunities to apply machine learning, analytics, and scalable
+                engineering to solve real-world problems.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info-panel">
+                <div class="contact-item"><span>EMAIL</span>
+                    <p>rakeshmahto625@gmail.com</p>
+                </div>
+                <div class="contact-item"><span>NETWORKS</span>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/rakesh-kumar-data-science/" target="_blank">LINKEDIN</a>
+                        <a href="https://github.com/RakeshKumar625" target="_blank">GITHUB</a>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="IDENTITY" required>
+                <input type="email" placeholder="EMAIL_ADDRESS" required>
+                <textarea placeholder="TRANSMISSION" rows="5" required></textarea>
+                <button type="submit" class="btn-primary">SEND_PACKET</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="copyright">© 2026 Rakesh Kumar. Built for Intelligence.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
